@@ -1,0 +1,5 @@
+model,accuracy,train_time_sec,parameters
+Linear Regression,0.72,0.1,102
+Random Forest,0.89,2.3,50000
+Neural Network,0.94,45.6,1200000
+XGBoost,0.91,8.2,25000
